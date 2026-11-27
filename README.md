@@ -1,8 +1,10 @@
 ### Hi, I'm Christine 👋
 
-I design and build **clean, accessible web products for Filipino users**, from the design system to the database. Based in San Juan, Metro Manila, learning front-end development one shipped project at a time.
+I design and build **clean, accessible web products for Filipino users**, from the design system to the database. I'm a 4th-year Computer Science student (Software Engineering) at FEU Institute of Technology, based in Metro Manila.
 
-**[Portfolio](https://tinapaaay.github.io/Personal-Portfolio/)** · **[TrailPeak case study](https://tinapaaay.github.io/Personal-Portfolio/case-trailpeak.html)**
+🌱 **Open to internships**, starting as early as December 2026.
+
+**[Portfolio](https://tinapaaay.github.io/Personal-Portfolio/)** · **[TrailPeak case study](https://tinapaaay.github.io/Personal-Portfolio/case-trailpeak.html)** · **[Résumé](https://tinapaaay.github.io/Personal-Portfolio/resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/tinapay/)**
 
 ---
 
@@ -23,11 +25,12 @@ I design and build **clean, accessible web products for Filipino users**, from t
 
 | Project | What it is |
 | --- | --- |
+| [Kongbu](https://tinapaaay.github.io/kongbu/) | EPS-TOPIK Korean review app in React and TypeScript, with 214 unit tests and browser tests |
 | [Personal Portfolio](https://tinapaaay.github.io/Personal-Portfolio/) | Editorial plum portfolio with live previews and GSAP scroll animations |
 | [Leemo Cocktails](https://github.com/tinapaaay/leemo-cocktails) | Cocktail bar landing page, built from its own design system |
 | [NEXPLAY concept](https://tinapaaay.github.io/nexplay-landing-page/) | Redesign of a live-commerce landing page (Night Signal design system) |
 | [CSS Casebook](https://github.com/tinapaaay/CSS_Casebook_MVP_v1) | Interactive CSS learning app with 48 debugging cases |
-| [Pugon](https://github.com/tinapaaay/Pugon---Savings-Tracker) | Cozy, gamified savings tracker with recipe-inspired goals |
+| [Little Feelings](https://tinapaaay.github.io/feelings-tracker/) | Feelings journal with private accounts, a Node.js and SQLite backend, and tests in CI |
 
 ---
 
@@ -42,5 +45,6 @@ I design and build **clean, accessible web products for Filipino users**, from t
 - **Design system before UI:** every project starts with a `DESIGN.md` of tokens and rules, linted with Google's design.md CLI.
 - **Accessible by default:** semantic HTML, keyboard focus, 44px tap targets, screen-reader checks.
 - **Decisions written down:** PRDs for *what*, ADRs for *why that way*.
+- **AI-assisted, human-decided:** I code with AI tools, and I make the product and design decisions, review the code and test the results myself.
 
-**Tools:** HTML · CSS · JavaScript · Supabase (Postgres) · GSAP · GitHub Pages · Figma
+**Tools:** HTML · CSS · JavaScript · TypeScript · React · Node.js · Supabase (Postgres) · SQLite · Vitest · Playwright · GitHub Actions · GSAP · Figma
