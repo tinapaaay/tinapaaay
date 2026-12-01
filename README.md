@@ -47,4 +47,10 @@ I design and build **clean, accessible web products for Filipino users**, from t
 - **Decisions written down:** PRDs for *what*, ADRs for *why that way*.
 - **AI-assisted, human-decided:** I code with AI tools, and I make the product and design decisions, review the code and test the results myself.
 
-**Tools:** HTML · CSS · JavaScript · TypeScript · React · Node.js · Supabase (Postgres) · SQLite · Vitest · Playwright · GitHub Actions · GSAP · Figma
+**Web and data:** HTML · CSS · JavaScript · SQL
+
+**Built with AI assistance:** TypeScript · React · GSAP · Node.js · Supabase (Postgres) · SQLite
+
+**Testing and tools:** Vitest · Playwright · Git · GitHub Actions · VS Code · Figma · AI-assisted coding
+
+**Other languages:** Python · Java · C++ · Kotlin · MATLAB · PHP
