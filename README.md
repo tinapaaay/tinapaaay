@@ -1,8 +1,10 @@
 ### Hi, I'm Christine 👋
 
-I'm a designer who builds. I make **clean, accessible web products for Filipino users**, from the design system to the database, and I learn front-end development one shipped project at a time. Based in San Juan, Metro Manila.
+I'm a designer who builds. I make **clean, accessible web products for Filipino users**, from the design system to the database. I'm a 4th-year Computer Science student (Software Engineering) at FEU Institute of Technology, based in Metro Manila.
 
-**[Portfolio](https://tinapaaay.github.io/Personal-Portfolio/)** · **[TrailPeak case study](https://tinapaaay.github.io/Personal-Portfolio/case-trailpeak.html)**
+🌱 **Open to internships**, starting as early as December 2026.
+
+**[Portfolio](https://tinapaaay.github.io/Personal-Portfolio/)** · **[TrailPeak case study](https://tinapaaay.github.io/Personal-Portfolio/case-trailpeak.html)** · **[Résumé](https://tinapaaay.github.io/Personal-Portfolio/resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/tinapay/)**
 
 ---
 
@@ -22,11 +24,12 @@ I'm a designer who builds. I make **clean, accessible web products for Filipino 
 
 | Project | What it is |
 | --- | --- |
+| [Kongbu](https://tinapaaay.github.io/kongbu/) | EPS-TOPIK Korean review app in React and TypeScript, with 214 unit tests and browser tests |
 | [Personal Portfolio](https://tinapaaay.github.io/Personal-Portfolio/) | Plum-and-cream portfolio with live previews and GSAP scroll animations |
 | [Leemo Cocktails](https://github.com/tinapaaay/leemo-cocktails) | Cocktail bar landing page, built from its own design system |
 | [NEXPLAY concept](https://tinapaaay.github.io/nexplay-landing-page/) | Redesign of a live-commerce landing page |
 | [CSS Casebook](https://github.com/tinapaaay/CSS_Casebook_MVP_v1) | Interactive CSS learning app with 48 debugging cases |
-| [Pugon](https://github.com/tinapaaay/Pugon---Savings-Tracker) | Cozy, gamified savings tracker with recipe-inspired goals |
+| [Little Feelings](https://tinapaaay.github.io/feelings-tracker/) | Feelings journal with private accounts, a Node.js and SQLite backend, and tests in CI |
 
 ---
 
@@ -35,6 +38,12 @@ I'm a designer who builds. I make **clean, accessible web products for Filipino 
 - **Design system first:** every project starts with a `DESIGN.md` of tokens and rules, linted with Google's design.md CLI.
 - **Accessible by default:** semantic HTML, keyboard focus, 44px tap targets, screen-reader checks.
 - **Decisions written down:** PRDs for *what*, ADRs for *why that way*, one PR per GitHub issue.
-- **AI as a pair, not a replacement:** I plan and design, then build with Claude, Codex and Gemini. I review every diff and keep the decisions mine.
+- **AI-assisted, human-decided:** I code with AI tools, and I make the product and design decisions, review the code and test the results myself.
 
-**Tools:** HTML · CSS · JavaScript · Supabase (Postgres) · GSAP · GitHub Pages · Figma · Claude Code · Codex · Gemini
+**Web and data:** HTML · CSS · JavaScript · SQL
+
+**Built with AI assistance:** TypeScript · React · GSAP · Node.js · Supabase (Postgres) · SQLite
+
+**Testing and tools:** Vitest · Playwright · Git · GitHub Actions · VS Code · Figma · AI-assisted coding
+
+**Other languages:** Python · Java · C++ · Kotlin · MATLAB · PHP
