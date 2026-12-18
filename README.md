@@ -24,6 +24,7 @@ I'm a designer who builds. I make **clean, accessible web products for Filipino 
 
 | Project | What it is |
 | --- | --- |
+| Raven (private) | Local app where I chat with Claude, Codex and Gemini in one window, with shared memory between them |
 | [Kongbu](https://tinapaaay.github.io/kongbu/) | EPS-TOPIK Korean review app in React and TypeScript, with 214 unit tests and browser tests |
 | [Personal Portfolio](https://tinapaaay.github.io/Personal-Portfolio/) | Plum-and-cream portfolio with live previews and GSAP scroll animations |
 | [Leemo Cocktails](https://github.com/tinapaaay/leemo-cocktails) | Cocktail bar landing page, built from its own design system |
